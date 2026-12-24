@@ -1,7 +1,7 @@
 # Hi, I'm Zakaria Elalaoui 👋
 
 **Independent JavaScript developer and open-source creator.**
-
+ 
 I build tools, libraries, and developer experiences around JavaScript, with a focus on simplicity, modularity, and exploring new programming paradigms.
 
 I'm the creator of [ZikoJS](https://github.com/zikojs), an open-source JavaScript ecosystem for building interactive applications, tools, and experiences.
